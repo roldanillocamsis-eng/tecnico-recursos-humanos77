@@ -1,0 +1,2 @@
+(window.cfWebpackJsonp=window.cfWebpackJsonp||[]).push([[182],{629:function(e,t,o){"use strict";o.r(t),o.d(t,"default",(function(){return n}));var s=o(89);class n extends s.f{constructor(e){super(e)}recordGoogleAnalyticsOutcome(e,t,o,s,n,a,c){const i={Category:e,Action:t,Label:o,Value:s,Successful:n,Timestamp:(new Date).toUTCString()};return this.serviceRequest({method:"POST",endpoint:"svc/audit-log/"+a+"/record/"+c+"/google-analytics-goal",data:i,isCognitoJson:!0,headers:this.getValidationHeaders()})}}}}]);
+//# sourceMappingURL=182.28108d0cfaacbd192b70.js.map
